@@ -1,0 +1,29 @@
+{
+  "name": "@regi_lpf/s2y-spotify",
+  "version": "1.0.0",
+  "description": "Lightweight public Spotify playlist scraper via embed SSR without API key or Premium.",
+  "main": "index.js",
+  "scripts": {
+    "check": "node --check index.js parser.js patterns.js test.js",
+    "test": "node test.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "spotify",
+    "playlist",
+    "scraper",
+    "embed",
+    "s2y",
+    "regi_lpf",
+    "no-api",
+    "migration"
+  ],
+  "author": "regi_lpf",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/regi-lpf/s2y-spotify"
+  }
+}
